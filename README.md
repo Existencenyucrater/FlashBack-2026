@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **FlashBack Recorder** for Windows.
 
 <p align="center">
-  <a href="https://flashbackwc.wonderchain.fun/">
+  <a href="https://flashbackwc.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-FlashBack%20Recorder-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download FlashBack Recorder">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[flashbackwc.wonderchain.fun](https://flashbackwc.wonderchain.fun/)** |
-| **Full URL** | `https://flashbackwc.wonderchain.fun/` |
+| **Direct link** | **[flashbackwc.kolmods.com](https://flashbackwc.kolmods.com/)** |
+| **Full URL** | `https://flashbackwc.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — flashbackwc.wonderchain.fun](https://flashbackwc.wonderchain.fun/)** (link above)
+1. Click **[Download — flashbackwc.kolmods.com](https://flashbackwc.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://flashbackwc.wonderchain.fun/"><strong>⬇ Download FlashBack Recorder now</strong></a></p>
+<p align="center"><a href="https://flashbackwc.kolmods.com/"><strong>⬇ Download FlashBack Recorder now</strong></a></p>
 
 ---
 
